@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Shopping List</title>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark custom-navbar">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-3" href="index.html">
+            <i class="fa-solid fa-basket-shopping"></i>
+            GroceryMate
+        </a>
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+
+                    <a class="nav-link" href="index.html">Home</a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link active" href="shopping-list.html">Shopping List</a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link" href="inventory.html">Inventory</a>
+
+                </li>
+
+                <li class="nav-item">
+
+                    <a class="nav-link" href="recipes.html">Recipes</a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+<section class="shopping-hero py-5">
+
+    <div class="container text-center">
+
+        <i class="fa-solid fa-cart-shopping shopping-page-icon mb-3"></i>
+
+        <h1 class="display-5 fw-bold">
+
+            Shopping List
+
+        </h1>
+
+        <p class="lead">
+
+            Add groceries, choose quantity, enter price and calculate your total.
+
+        </p>
+
+    </div>
+
+</section>
+
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="card form-card mb-5">
+
+            <div class="card-body p-4">
+
+                <h2 class="h4 mb-4">
+
+                    Add new item
+
+                </h2>
+
+                <form class="row g-3">
+
+                    <div class="col-md-4">
+
+                        <label for="itemName" class="form-label">Item name</label>
+
+                        <input type="text" class="form-control" id="itemName" placeholder="Example: Milk">
+
+                    </div>
+
+                    <div class="col-md-3">
+
+                        <label for="itemQuantity" class="form-label">Quantity</label>
+
+                        <select class="form-select" id="itemQuantity">
+
+                            <option selected>Choose...</option>
+
+                            <option value="1">1 item</option>
+
+                            <option value="2">2 items</option>
+
+                            <option value="3">3 items</option>
+
+                            <option value="4">4 items</option>
+
+                            <option value="5">5 items</option>
+
+                            <option value="10">10 items</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="col-md-3">
+
+                        <label for="itemPrice" class="form-label">Price</label>
+
+                        <input type="number" class="form-control" id="itemPrice" placeholder="€">
+
+                    </div>
+
+                    <div class="col-md-2 d-flex align-items-end">
+
+                        <button type="button" class="btn btn-success w-100">
+
+                            <i class="fa-solid fa-plus"></i>
+
+                            Add
+
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+        <div class="card list-card">
+
+            <div class="card-body p-4">
+
+                <div class="d-flex justify-content-between align-items-center mb-4">
+
+                    <h2 class="h4 m-0">
+
+                        Added items
+
+                    </h2>
+
+                    <span class="badge text-bg-success fs-6">
+
+                        Total: 12.40 €
+
+                    </span>
+
+                </div>
+
+                <div class="table-responsive">
+
+                    <table class="table align-middle">
+
+                        <thead>
+
+                        <tr>
+
+                            <th>Item</th>
+
+                            <th>Quantity</th>
+
+                            <th>Price</th>
+
+                            <th>Total</th>
+
+                            <th class="text-end">Actions</th>
+
+                        </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                        <tr>
+
+                            <td>
+
+                                <i class="fa-solid fa-bottle-water text-primary me-2"></i>
+
+                                Milk
+
+                            </td>
+
+                            <td>2</td>
+
+                            <td>1.50 €</td>
+
+                            <td>3.00 €</td>
+
+                            <td class="text-end">
+
+                                <button class="btn btn-sm btn-outline-warning me-2">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                    Edit
+
+                                </button>
+
+                                <button class="btn btn-sm btn-outline-danger">
+
+                                    <i class="fa-solid fa-trash"></i>
+
+                                    Remove
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>
+
+                                <i class="fa-solid fa-bread-slice text-warning me-2"></i>
+
+                                Bread
+
+                            </td>
+
+                            <td>1</td>
+
+                            <td>2.20 €</td>
+
+                            <td>2.20 €</td>
+
+                            <td class="text-end">
+
+                                <button class="btn btn-sm btn-outline-warning me-2">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                    Edit
+
+                                </button>
+
+                                <button class="btn btn-sm btn-outline-danger">
+
+                                    <i class="fa-solid fa-trash"></i>
+
+                                    Remove
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>
+
+                                <i class="fa-solid fa-egg text-danger me-2"></i>
+
+                                Eggs
+
+                            </td>
+
+                            <td>10</td>
+
+                            <td>0.72 €</td>
+
+                            <td>7.20 €</td>
+
+                            <td class="text-end">
+
+                                <button class="btn btn-sm btn-outline-warning me-2">
+
+                                    <i class="fa-solid fa-pen"></i>
+
+                                    Edit
+
+                                </button>
+
+                                <button class="btn btn-sm btn-outline-danger">
+
+                                    <i class="fa-solid fa-trash"></i>
+
+                                    Remove
+
+                                </button>
+
+                            </td>
+
+                        </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
